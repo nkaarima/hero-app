@@ -6,7 +6,7 @@ import { Linkedin, Facebook  } from 'lucide-react';
 
 const Footer = () => {
     return (
-        <div className="mt-7 max-w-[1200px]  mx-auto bg-[#001931]">
+        <div className="mt-7 bg-[#001931]">
              <div className="px-[80px] pt-[35px] flex flex-col justify-between items-center md:flex-row">
                  <div className="flex gap-2 items-center">
                         <img src={logoImg} className="w-[40px] h-[40px]" alt="" />

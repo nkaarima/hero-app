@@ -28,11 +28,6 @@ export const router= createBrowserRouter([
        {
          path:'/installation',
          Component:Installation
-       },
-
-       {
-        path:'https://github.com/nkaarima',
-        Component:Root
        }
 
 
