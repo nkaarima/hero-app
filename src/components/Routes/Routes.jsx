@@ -24,6 +24,7 @@ export const router= createBrowserRouter([
        },
 
        {
+        loader: () => fetch('data.json'),
         path:'/apps',
         Component:Apps
        },

@@ -10,7 +10,7 @@ const IndividualApp = ({appData}) => {
 
          <NavLink to="/appDetails">
             
-             <div className="max-w-[348px] border-2 border-red-300 p-2 space-y-2">
+             <div className="max-w-[348px] bg-white p-3 space-y-2">
 
             <div>
                  <img src={image} className="w-[325px] h-[250px]" alt="" />

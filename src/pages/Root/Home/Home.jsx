@@ -11,7 +11,7 @@ const Home = () => {
      const appsData= data.slice(0,8);
     //console.log(appsData);
     return (
-        <div>
+        <div className="">
            <Banner></Banner>
            <StateSection></StateSection>
            <TrendingApps appsData={appsData}></TrendingApps>

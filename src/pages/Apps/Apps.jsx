@@ -1,9 +1,68 @@
-import React from 'react';
+import React, { useState } from 'react';
+import { useLoaderData } from 'react-router-dom';
+import IndividualApp from '../IndividualApp/IndividualApp';
 
 const Apps = () => {
+
+     const data= useLoaderData();    
+
+    const [name,setName] =useState(['']);
+
+
+    const handleSubmit= (e) =>{
+        e.preventDefault();
+    }
+   
+  
+    const filteredApps= data.filter(appData => appData.title.toLowerCase().includes(name));
+   
+
+   const handleNameChange = (e) => {
+      setName(e.target.value.toLowerCase());
+       
+   }
+
+   //console.log(name);
+
+
+
     return (
-        <div>
-            <h1>Apps</h1>
+        <div className="p-[80px]">
+             <div className="text-center">
+
+                 <h1 className="font-bold text-[48px]">Our All Applications</h1>
+                <p className="text-[#627382]">Explore All Apps on the Market developed by us. We code for Millions</p>
+
+             </div>
+
+             <div className="flex justify-between">
+                 <h1 className="font-semibold">
+                        <span>(</span>{data.length} Apps Found
+                        <span>)</span>
+                  </h1>
+                
+                <form onSubmit={handleSubmit}>
+                    <input type="text" name="search-app" id="" placeholder="search Apps" 
+                     defaultValue={name}
+                     onChange={handleNameChange}
+                                   
+                    className="border-2  
+                           border-[#d2d2d2]" />
+
+                </form>
+                
+             </div>
+
+                    <div className="grid grid-cols-1 gap-6 md:grid-cols-4 mt-2.5">
+
+                {  (filteredApps.length > 0 ? filteredApps : data).
+                     map(appData=> <IndividualApp key={appData.id} appData={appData}></IndividualApp>)
+                
+                }
+
+
+             </div>        
+           
         </div>
     );
 };

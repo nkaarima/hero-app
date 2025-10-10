@@ -5,10 +5,16 @@ import Footer from '../../components/Footer/Footer';
 
 const Root = () => {
     return (
-        <div className="max-w-[1200px] mx-auto">
-            <Navbar></Navbar>
-            <Outlet></Outlet>
-            <Footer></Footer>
+        <div className=" bg-[#e5e7eb]">
+              <div className="max-w-[1200px] mx-auto">
+                   <Navbar></Navbar>
+              
+                    <Outlet></Outlet>
+            
+                    <Footer></Footer>
+           
+              </div>
+           
         </div>
     );
 };
