@@ -3,6 +3,7 @@ import Root from "../../pages/Root/Root";
 import Home from "../../pages/Root/Home/Home";
 import Apps from "../../pages/Apps/Apps";
 import Installation from "../../pages/Installation/Installation";
+import AppDetails from "../../pages/AppDetails/AppDetails";
 
 
 
@@ -16,6 +17,7 @@ export const router= createBrowserRouter([
    
        {
          index:true,
+         loader: () => fetch('data.json'),
          path:'/',
          Component:Home
        },
@@ -28,6 +30,11 @@ export const router= createBrowserRouter([
        {
          path:'/installation',
          Component:Installation
+       },
+
+       {
+        path:'/appDetails',
+        Component:AppDetails
        }
 
 

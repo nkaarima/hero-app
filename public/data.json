@@ -1,0 +1,344 @@
+[
+  {
+    "image": "https://hyperdynamicdn.fra1.chatflowassets.com/content/f/20250726151822/chatflow-XL-min.png",
+    "title": "ChatFlow",
+    "companyName": "FlowTech",
+    "id": 301,
+    "description": "Instant messaging with secure encryption and fun stickers.",
+    "size": 85,
+    "reviews": 12045,
+    "ratingAvg": 4.6,
+    "downloads": 1500000,
+    "ratings": [
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 120 },
+      { "name": "3 star", "count": 430 },
+      { "name": "4 star", "count": 2400 },
+      { "name": "5 star", "count": 8910 }
+    ]
+  },
+  {
+    "image": "https://play-lh.googleusercontent.com/XbyPYUvaiayhseYJkxprcSRwnRCm3wtlEQq9SW7eQ-aCaYCbqi3NSweLJgzK_i1u2EY",
+    "title": "FitTrack",
+    "companyName": "HealthMetrics",
+    "id": 302,
+    "description": "Track your workouts, calories, and health goals in one app.",
+    "size": 72,
+    "reviews": 8720,
+    "ratingAvg": 4.2,
+    "downloads": 980000,
+    "ratings": [
+      { "name": "1 star", "count": 70 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 800 },
+      { "name": "4 star", "count": 2600 },
+      { "name": "5 star", "count": 5230 }
+    ]
+  },
+  {
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/1c/d1/941cd1fe-a172-55e8-b9db-40255b31e3f0/notes-0-0-1x_U007epad-0-1-0-85-220.png/1200x630wa.png",
+    "title": "NoteMaster",
+    "companyName": "WriteSoft",
+    "id": 303,
+    "description": "A minimal and powerful notes app, sync across devices.",
+    "size": 48,
+    "reviews": 6520,
+    "ratingAvg": 4.0,
+    "downloads": 720000,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 120 },
+      { "name": "3 star", "count": 500 },
+      { "name": "4 star", "count": 2000 },
+      { "name": "5 star", "count": 3860 }
+    ]
+  },
+  {
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5a/12/05/5a120512-6423-8445-19a0-40802f634380/AppIcon-0-0-1x_U007epad-0-0-0-0-85-220.png/512x512bb.jpg",
+    "title": "TuneWave",
+    "companyName": "AudioLab",
+    "id": 304,
+    "description": "Stream music, create playlists, offline mode supported.",
+    "size": 110,
+    "reviews": 21045,
+    "ratingAvg": 4.7,
+    "downloads": 3200000,
+    "ratings": [
+      { "name": "1 star", "count": 210 },
+      { "name": "2 star", "count": 150 },
+      { "name": "3 star", "count": 600 },
+      { "name": "4 star", "count": 5200 },
+      { "name": "5 star", "count": 15285 }
+    ]
+  },
+  {
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ21Fz9IMI-rBPQ8QW5kHqYO25ePzNYh7cjAQ&s",
+    "title": "FoodieGo",
+    "companyName": "GourmetApps",
+    "id": 305,
+    "description": "Order food, browse menus, track delivery in real time.",
+    "size": 95,
+    "reviews": 15480,
+    "ratingAvg": 4.5,
+    "downloads": 1800000,
+    "ratings": [
+      { "name": "1 star", "count": 130 },
+      { "name": "2 star", "count": 220 },
+      { "name": "3 star", "count": 770 },
+      { "name": "4 star", "count": 3500 },
+      { "name": "5 star", "count": 11000 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1519677100203-a0e668c92439",
+    "title": "TravelMate",
+    "companyName": "WanderSoft",
+    "id": 306,
+    "description": "Plan trips, book hotels, explore local guides.",
+    "size": 125,
+    "reviews": 10890,
+    "ratingAvg": 4.3,
+    "downloads": 950000,
+    "ratings": [
+      { "name": "1 star", "count": 90 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 600 },
+      { "name": "4 star", "count": 3200 },
+      { "name": "5 star", "count": 6800 }
+    ]
+  },
+  {
+    "image": "https://play-lh.googleusercontent.com/vooPUl81zA1MCbt8N9OZW_YhIY67vxB341tFYgvXulMXM--3QlfTcuxpoDfNQBnLK8r6=w240-h480-rw",
+    "title": "CamSnap",
+    "companyName": "PixelForge",
+    "id": 307,
+    "description": "Capture and edit photos with pro filters and tools.",
+    "size": 98,
+    "reviews": 12075,
+    "ratingAvg": 4.4,
+    "downloads": 1400000,
+    "ratings": [
+      { "name": "1 star", "count": 110 },
+      { "name": "2 star", "count": 160 },
+      { "name": "3 star", "count": 800 },
+      { "name": "4 star", "count": 4000 },
+      { "name": "5 star", "count": 7225 }
+    ]
+  },
+  {
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/d9/42/2f/d9422f08-c651-c6f2-1bee-87d31b7b7e40/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/1200x600wa.png",
+    "title": "LearnLang",
+    "companyName": "EduTech",
+    "id": 308,
+    "description": "Language learning with interactive lessons and games.",
+    "size": 60,
+    "reviews": 9650,
+    "ratingAvg": 4.1,
+    "downloads": 850000,
+    "ratings": [
+      { "name": "1 star", "count": 80 },
+      { "name": "2 star", "count": 140 },
+      { "name": "3 star", "count": 700 },
+      { "name": "4 star", "count": 3000 },
+      { "name": "5 star", "count": 5730 }
+    ]
+  },
+  {
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-PjRQsIPZN8kZRdsZeF-gigr-bXnc3xBcLA&s",
+    "title": "MindChill",
+    "companyName": "Zenitude",
+    "id": 309,
+    "description": "Meditation, sleep sounds, and mental wellness toolkit.",
+    "size": 65,
+    "reviews": 11800,
+    "ratingAvg": 4.5,
+    "downloads": 1100000,
+    "ratings": [
+      { "name": "1 star", "count": 70 },
+      { "name": "2 star", "count": 130 },
+      { "name": "3 star", "count": 670 },
+      { "name": "4 star", "count": 4200 },
+      { "name": "5 star", "count": 6200 }
+    ]
+  },
+  {
+    "image": "https://play-lh.googleusercontent.com/JxPBqhNAMKcNQZDvKSfPnOz1GIOkckfeSrb2H2C53CrwS-hXGzbdgKKu4mfPsIlN1-8d",
+    "title": "TaskPro",
+    "companyName": "OrganizeIt",
+    "id": 310,
+    "description": "To-do & task manager with reminders, subtasks, and sync.",
+    "size": 55,
+    "reviews": 9300,
+    "ratingAvg": 4.2,
+    "downloads": 780000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 120 },
+      { "name": "3 star", "count": 600 },
+      { "name": "4 star", "count": 3000 },
+      { "name": "5 star", "count": 3530 }
+    ]
+  },
+  {
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGxJyCV_B1Nrb542bfBAus3QCpHuH8KOUAaw&s",
+    "title": "DriveSafe",
+    "companyName": "AutoShield",
+    "id": 311,
+    "description": "Car dashboard app: navigation, damage alerts, trip logs.",
+    "size": 80,
+    "reviews": 7250,
+    "ratingAvg": 4.0,
+    "downloads": 640000,
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 170 },
+      { "name": "3 star", "count": 530 },
+      { "name": "4 star", "count": 2800 },
+      { "name": "5 star", "count": 3590 }
+    ]
+  },
+  {
+    "image": "https://m.media-amazon.com/images/I/71zelFQXCxL.png",
+    "title": "WeatherNow",
+    "companyName": "ClimaCorp",
+    "id": 312,
+    "description": "Accurate weather forecasts, radar maps, and alerts.",
+    "size": 60,
+    "reviews": 14320,
+    "ratingAvg": 4.3,
+    "downloads": 1250000,
+    "ratings": [
+      { "name": "1 star", "count": 90 },
+      { "name": "2 star", "count": 180 },
+      { "name": "3 star", "count": 700 },
+      { "name": "4 star", "count": 4200 },
+      { "name": "5 star", "count": 8520 }
+    ]
+  },
+  {
+    "image": "https://trinity-core-s3.s3.us-west-1.amazonaws.com/fortunly/4600/FinancePal-Logo.png",
+    "title": "FinancePal",
+    "companyName": "MoneyWise",
+    "id": 313,
+    "description": "Budgeting, expense tracking & financial planning app.",
+    "size": 75,
+    "reviews": 10800,
+    "ratingAvg": 4.4,
+    "downloads": 950000,
+    "ratings": [
+      { "name": "1 star", "count": 80 },
+      { "name": "2 star", "count": 150 },
+      { "name": "3 star", "count": 550 },
+      { "name": "4 star", "count": 3500 },
+      { "name": "5 star", "count": 5720 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/280x280_RS/91/b3/44/91b34471244ed2d4b385b34e02cee2b4.jpg",
+    "title": "RecipeHub",
+    "companyName": "CookEase",
+    "id": 314,
+    "description": "Thousands of recipes, step-by-step instructions and shopping lists.",
+    "size": 90,
+    "reviews": 9200,
+    "ratingAvg": 4.1,
+    "downloads": 800000,
+    "ratings": [
+      { "name": "1 star", "count": 70 },
+      { "name": "2 star", "count": 130 },
+      { "name": "3 star", "count": 600 },
+      { "name": "4 star", "count": 3000 },
+      { "name": "5 star", "count": 3300 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/NewsFlash_app_icon.svg/1024px-NewsFlash_app_icon.svg.png",
+    "title": "NewsFlash",
+    "companyName": "MediaPulse",
+    "id": 315,
+    "description": "Real-time news, personalized feed, offline reading mode.",
+    "size": 65,
+    "reviews": 15020,
+    "ratingAvg": 4.2,
+    "downloads": 1100000,
+    "ratings": [
+      { "name": "1 star", "count": 120 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 800 },
+      { "name": "4 star", "count": 4900 },
+      { "name": "5 star", "count": 9100 }
+    ]
+  },
+  {
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/29/a4/0929a419-9416-413d-f2a5-8627ca114f4b/AppIcon-0-0-85-220-0-0-5-0-2x-sRGB.png/1200x600bf.png",
+    "title": "TranslatorX",
+    "companyName": "LingoTech",
+    "id": 316,
+    "description": "Translate text & voice in 100+ languages instantly.",
+    "size": 50,
+    "reviews": 8300,
+    "ratingAvg": 4.3,
+    "downloads": 700000,
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 140 },
+      { "name": "3 star", "count": 550 },
+      { "name": "4 star", "count": 3000 },
+      { "name": "5 star", "count": 4550 }
+    ]
+  },
+  {
+    "image": "https://play-lh.googleusercontent.com/-uXUNxzVHtk5O1etBj697H2LioJlcLuiUctqf8y1h0s0egh06oJhptpTZK70nt_7U4U",
+    "title": "WorkoutPro",
+    "companyName": "FitForge",
+    "id": 317,
+    "description": "Home workouts, video coaching, and progress tracking.",
+    "size": 78,
+    "reviews": 9600,
+    "ratingAvg": 4.4,
+    "downloads": 890000,
+    "ratings": [
+      { "name": "1 star", "count": 70 },
+      { "name": "2 star", "count": 160 },
+      { "name": "3 star", "count": 600 },
+      { "name": "4 star", "count": 3600 },
+      { "name": "5 star", "count": 5170 }
+    ]
+  },
+  {
+    "image": "https://play-lh.googleusercontent.com/-fsNC6cqLh2oGZ0VpaYKeNPgoy3EYp8x2Ne2fQVVSUqXeT_P3sMMyaQP2dJswhu_SHpY",
+    "title": "ScanIt",
+    "companyName": "DocuSoft",
+    "id": 318,
+    "description": "Scan documents, OCR, save as PDF or image.",
+    "size": 55,
+    "reviews": 7700,
+    "ratingAvg": 4.1,
+    "downloads": 600000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 120 },
+      { "name": "3 star", "count": 500 },
+      { "name": "4 star", "count": 2500 },
+      { "name": "5 star", "count": 4530 }
+    ]
+  },
+  {
+    "image": "https://is5-ssl.mzstatic.com/image/thumb/Purple117/v4/c5/41/10/c5411067-540c-45bd-92cd-2759eef907e8/source/512x512bb.jpg",
+    "title": "BuddyChat",
+    "companyName": "SocialNet",
+    "id": 319,
+    "description": "Social network with chat, stories, and groups.",
+    "size": 88,
+    "reviews": 13000,
+    "ratingAvg": 4.5,
+    "downloads": 1700000,
+    "ratings": [
+      { "name": "1 star", "count": 100 },
+      { "name": "2 star", "count": 180 },
+      { "name": "3 star", "count": 800 },
+      { "name": "4 star", "count": 4400 },
+      { "name": "5 star", "count": 7460 }
+    ]
+  }
+]

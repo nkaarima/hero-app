@@ -7,13 +7,13 @@ import bgImg from '../../assets/hero.png';
 
 const imageInfo=[
 
-    {
+    {   id:1,
         imageType:googleImg,
         imageName:"Google Play",
         link: 'https://play.google.com/store/games?hl=en&pli=1'
     },
 
-    {
+    {   id:2,
         imageType:appleImg,
         imageName:"App Store",
         link: 'https://www.apple.com/app-store/'
@@ -31,20 +31,9 @@ const Banner = () => {
             </p>
 
             <div className="font-semibold mt-3.5 flex justify-center">
-
-
-                   {/* <button className="border-1 border-[#d2d2d2] mr-3 flex">
-                     <img src={googleImg} className="w-[26px] h-[26px] px-1" alt="" />
-                        <p>Google Play</p>
-
-                    </button>
-                 <button className="border-1 border-[#d2d2d2] flex">
-                        <img src={appleImg} className="w-[26px] h-[26px] px-1" alt="" />
-                        <p>App Store</p> 
-                    </button>   */}
              
                {
-                imageInfo.map(image=><AppButtons image={image}></AppButtons>)
+                imageInfo.map(image=><AppButtons key={image.id} image={image}></AppButtons>)
                }
                   
 
