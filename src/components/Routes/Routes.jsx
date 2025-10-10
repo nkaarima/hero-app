@@ -4,6 +4,7 @@ import Home from "../../pages/Root/Home/Home";
 import Apps from "../../pages/Apps/Apps";
 import Installation from "../../pages/Installation/Installation";
 import AppDetails from "../../pages/AppDetails/AppDetails";
+import AppList from "../../pages/AppList/AppList";
 
 
 
@@ -35,6 +36,11 @@ export const router= createBrowserRouter([
        {
         path:'/appDetails',
         Component:AppDetails
+       },
+       {
+        loader: () => fetch('data.json'),
+        path:'/applist',
+        Component:AppList
        }
 
 

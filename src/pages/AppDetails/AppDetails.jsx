@@ -1,10 +1,13 @@
 import React from 'react';
 
 const AppDetails = () => {
+
+
     return (
         <div>
-            AppDetails
-        </div>
+            <h1>App Details</h1>
+        </div>         
+        
     );
 };
 

@@ -1,7 +1,7 @@
 import React from 'react';
 import IndividualApp from '../IndividualApp/IndividualApp';
 
-const TrendingApps = ({firstEightAppData}) => {
+const TrendingApps = ({appsData}) => {
      //console.log(appsData);
 
     
@@ -15,7 +15,7 @@ const TrendingApps = ({firstEightAppData}) => {
            <div className="grid grid-cols-1 gap-6 md:grid-cols-4 ">
 
               {
-                firstEightAppData.map(appData=> <IndividualApp key={appData.id} appData={appData}></IndividualApp>)
+                appsData.map(appData=> <IndividualApp key={appData.id} appData={appData}></IndividualApp>)
               } 
   
 
