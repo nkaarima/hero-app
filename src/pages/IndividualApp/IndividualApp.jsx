@@ -1,14 +1,16 @@
 import React from 'react';
 import  downloadImg from'../../assets/icon-downloads.png';
 import ratingImg from '../../assets/icon-ratings.png';
-import { NavLink } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 
 const IndividualApp = ({appData}) => {
-       const {image,title,downloads,ratingAvg} = appData;
+      //console.log(typeof appData);
+       const {id,image,title,downloads,ratingAvg} = appData;
        
     return (
+       
 
-         <NavLink to="/appDetails">
+         <Link to={`/appDetails/${id}`}>
             
              <div className="max-w-[348px] bg-white p-3 space-y-2">
 
@@ -38,7 +40,7 @@ const IndividualApp = ({appData}) => {
         </div>
 
 
-         </NavLink>
+         </Link>
         
     );
 };

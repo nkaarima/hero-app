@@ -3,7 +3,7 @@ import '../../App.css';
 import '../Navbar/Navbar.css';
 import logoImg from '../../assets/logo.png';
 import buttonImg from '../../assets/github.png';
-import { NavLink } from 'react-router-dom';
+import {Link, NavLink } from 'react-router-dom';
 
 const Navbar = () => {
     return (
@@ -26,7 +26,7 @@ const Navbar = () => {
                     </div>
                     <img src={logoImg} className="w-[40px] h-[40px]" alt="" />
                     
-                    <NavLink><h2 className="text-[16px] textColor ml-1">Hero IO</h2></NavLink>
+                    <Link to="/"><h2 className="text-[16px] textColor ml-1">Hero IO</h2></Link>
                     
                 </div>
 
@@ -42,7 +42,7 @@ const Navbar = () => {
 
                 <div className="navbar-end">
                     <button className="btn backgroundColor text-white flex">
-                            <NavLink to="https://github.com/nkaarima"><img src={buttonImg }></img></NavLink>
+                            <Link to="https://github.com/nkaarima"><img src={buttonImg }></img></Link>
                             <p>Contribute</p>
                     </button>
                             

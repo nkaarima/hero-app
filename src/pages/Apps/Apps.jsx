@@ -4,10 +4,8 @@ import IndividualApp from '../IndividualApp/IndividualApp';
 
 const Apps = () => {
 
-     const data= useLoaderData();    
-
-    const [name,setName] =useState(['']);
-
+  const data= useLoaderData();       
+   const [name,setName] =useState('');
 
     const handleSubmit= (e) =>{
         e.preventDefault();
@@ -37,7 +35,7 @@ const Apps = () => {
 
              <div className="flex justify-between">
                  <h1 className="font-semibold">
-                        <span>(</span>{data.length} Apps Found
+                        <span>(</span>{filteredApps.length > 0 ? filteredApps.length : data.length} Apps Found
                         <span>)</span>
                   </h1>
                 
@@ -55,7 +53,7 @@ const Apps = () => {
 
                     <div className="grid grid-cols-1 gap-6 md:grid-cols-4 mt-2.5">
 
-                {  (filteredApps.length > 0 ? filteredApps : data).
+                {    (filteredApps.length > 0 ? filteredApps :data).
                      map(appData=> <IndividualApp key={appData.id} appData={appData}></IndividualApp>)
                 
                 }
