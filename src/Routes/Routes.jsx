@@ -7,6 +7,7 @@ import AppDetails from "../pages/AppDetails/AppDetails";
 import AppList from "../pages/AppList/AppList";
 import { Suspense } from "react";
 import { SpaceIcon } from "lucide-react";
+import ErrorPage from "../pages/ErrorPage/ErrorPage";
 
 
 
@@ -16,6 +17,7 @@ export const router= createBrowserRouter([
      {
         path:'/',
         Component: Root,
+        errorElement: <ErrorPage></ErrorPage>,
         children:[
    
        {
