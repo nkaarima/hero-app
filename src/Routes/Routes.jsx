@@ -18,51 +18,35 @@ export const router= createBrowserRouter([
    
        {
          index:true,
-         loader: async () => {
-            const res= await fetch('/data.json');
-            return res.json();
-         },
+         loader: () => fetch('/data.json'),
 
          path:'/',
-        element:<Home></Home>
+        Component:Home
        },
 
        {
         path:'/apps',
-        loader: async () => {
-            const res= await fetch('/data.json');
-            return res.json();
-         },
-        element:<Apps></Apps>
+        loader: () => fetch('/data.json'),
+        Component:Apps
        },
        
        {
-         loader: async () => {
-            const res= await fetch('/data.json');
-            return res.json();
-         },
+         loader:  () =>  fetch('/data.json'),
          path:'/installation',
-         element:<Installation></Installation>
+        Component:Installation
        },
 
        {
-        loader: async () => {
-             const res= await fetch('/data.json');
-             return res.json();
-         },
-         
+        loader: () => fetch('/data.json'),  
         path:'/appDetails/:id',
-        element:<AppDetails></AppDetails>
+       Component:AppDetails
         
        },
        {
         
         path:'/applist',
-         loader: async () => {
-            const res= await fetch('/data.json');
-            return res.json();
-         },
-        element:<AppList></AppList>
+         loader: () =>  fetch('/data.json'),
+        Component:AppList
        }
 
 
