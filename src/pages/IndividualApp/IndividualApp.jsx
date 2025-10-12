@@ -4,7 +4,7 @@ import ratingImg from '../../assets/icon-ratings.png';
 import { Link } from 'react-router-dom';
 
 const IndividualApp = ({appData}) => {
-      //console.log(typeof appData);
+     
        const {id,image,title,downloads,ratingAvg} = appData;
        
     return (

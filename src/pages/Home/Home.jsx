@@ -1,10 +1,9 @@
 import React from 'react';
 import Banner from '../../components/Banner/Banner';
 import StateSection from '../../components/StateSection/StateSection';
-import { Link, NavLink, useLoaderData } from 'react-router-dom';
+import { Link, useLoaderData } from 'react-router-dom';
 import '../../App.css'
 import IndividualApp from '../IndividualApp/IndividualApp';
-
 
 const Home = () => {
    
@@ -36,7 +35,7 @@ const Home = () => {
            
            <div className="flex justify-center mt-5">
                     
-                <button className="backgroundColor text-white"><NavLink to="applist">Show All</NavLink></button>
+                <button className="backgroundColor text-white"><Link to="applist">Show All</Link></button>
 
                        
            </div>

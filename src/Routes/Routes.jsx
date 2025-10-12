@@ -5,11 +5,7 @@ import Apps from "../pages/Apps/Apps";
 import Installation from "../pages/Installation/Installation";
 import AppDetails from "../pages/AppDetails/AppDetails";
 import AppList from "../pages/AppList/AppList";
-import { Suspense } from "react";
-import { SpaceIcon } from "lucide-react";
 import ErrorPage from "../pages/ErrorPage/ErrorPage";
-
-
 
 
 export const router= createBrowserRouter([
@@ -28,7 +24,7 @@ export const router= createBrowserRouter([
          },
 
          path:'/',
-         Component:Home
+        element:<Home></Home>
        },
 
        {
@@ -37,12 +33,16 @@ export const router= createBrowserRouter([
             const res= await fetch('/data.json');
             return res.json();
          },
-        Component:Apps
+        element:<Apps></Apps>
        },
        
        {
+         loader: async () => {
+            const res= await fetch('/data.json');
+            return res.json();
+         },
          path:'/installation',
-         Component:Installation
+         element:<Installation></Installation>
        },
 
        {
@@ -52,7 +52,7 @@ export const router= createBrowserRouter([
          },
          
         path:'/appDetails/:id',
-        Component:AppDetails
+        element:<AppDetails></AppDetails>
         
        },
        {
@@ -62,7 +62,7 @@ export const router= createBrowserRouter([
             const res= await fetch('/data.json');
             return res.json();
          },
-        Component:AppList
+        element:<AppList></AppList>
        }
 
 

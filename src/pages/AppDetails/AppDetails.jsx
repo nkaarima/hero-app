@@ -7,6 +7,7 @@ import reviewImg from '../../assets/icon-review.png';
 import { toast } from 'react-toastify';
 
 
+
 const AppDetails = () => {
     
      const [disabled,setDisabled]= useState(false);
@@ -14,6 +15,7 @@ const AppDetails = () => {
      const handleClick = () => {
           setDisabled(true);
           toast('App has been installed!');
+
      }
 
      const {id}=  useParams();
@@ -26,9 +28,8 @@ const AppDetails = () => {
       const data = apps.find(app => app.id === appId);
       //console.log(data);
 
-      const {companyName,description,downloads,image,ratingAvg,reviews,title,size,ratings}= data;
-      console.log(ratings);
-
+      const {companyName,description,downloads,image,ratingAvg,reviews,title,size}= data;
+      
       
     return (
         <div>
