@@ -11,7 +11,7 @@ const Home = () => {
      const data =useLoaderData();
 
      const appsData=data.slice(0,8);
-     console.log(appsData);
+     //console.log(appsData);
    
     return (
         <div>

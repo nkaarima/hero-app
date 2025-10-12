@@ -1,12 +1,21 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { useLoaderData, useParams } from 'react-router-dom';
 import '../../App.css';
 import  donwloadImg from '../../assets/icon-downloads.png';
 import ratingImg from '../../assets/icon-ratings.png';
 import reviewImg from '../../assets/icon-review.png';
+import { toast } from 'react-toastify';
 
 
 const AppDetails = () => {
+    
+     const [disabled,setDisabled]= useState(false);
+
+     const handleClick = () => {
+          setDisabled(true);
+          toast('App has been installed!');
+     }
+
      const {id}=  useParams();
     
       const appId= parseInt(id);
@@ -15,9 +24,10 @@ const AppDetails = () => {
       //console.log(typeof appId);
    
       const data = apps.find(app => app.id === appId);
-      console.log(data);
+      //console.log(data);
 
-      const {companyName,description,downloads,image,ratingAvg,reviews,title,size}= data;
+      const {companyName,description,downloads,image,ratingAvg,reviews,title,size,ratings}= data;
+      console.log(ratings);
 
       
     return (
@@ -57,15 +67,20 @@ const AppDetails = () => {
                             
                             </div>
 
-                           <button className="bg-[#00d390] text-white w-[239px] px-[20px]">Install Now <span>({size})</span> MB</button>
+                           <button onClick={handleClick} disabled={disabled} className="bg-[#00d390] text-white w-[239px] px-[20px]">
+                            
+                             {disabled ? "Installed" : "Install Now"} <span>({size})</span> MB</button>
 
                         </div>
 
                   </div>
 
              </div>
-
                
+                 <div className="space-y-2.5">
+                     <h1 className="text-[24px]">Description</h1>
+                     <p className="text-[#627382]">{description}</p>
+                 </div>
 
             
         </div>         

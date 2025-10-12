@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { useLoaderData } from 'react-router-dom';
 import IndividualApp from '../IndividualApp/IndividualApp';
+import { toast } from 'react-toastify';
 
 const Apps = () => {
 
@@ -13,6 +14,10 @@ const Apps = () => {
    
   
     const filteredApps= data.filter(appData => appData.title.toLowerCase().includes(name));
+
+    if(filteredApps.length === 0){
+       toast('No app has been found');
+    }
    
 
    const handleNameChange = (e) => {
